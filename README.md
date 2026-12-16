@@ -1,2 +1,26 @@
-# Practice 2026
-Mozilla Thunderbird 153 ESR research: installation, IMAP/SMTP setup, testing, ISO/IEC 25010 evaluation.
+# Материалы учебной практики ПМ.03
+Тема: «Исследование почтового клиента Mozilla Thunderbird»
+Студент: Бердикулова З.Х
+
+## О репозитории
+
+Репозиторий содержит материалы учебной практики по ПМ.03: инструкцию по установке Mozilla Thunderbird, тест-кейсы, анализ качества по ISO/IEC 25010 и скриншоты выполненной работы.
+
+## Состав репозитория
+
+- docs/installation.md — установка и настройка Thunderbird (IMAP/SMTP)
+- docs/analysis.md — анализ качества по ISO/IEC 25010
+- tests/test-cases.md — тест-кейсы
+- screenshots/ — скриншоты выполненной работы
+- .gitignore — файлы, которые не попадают в репозиторий
+
+## Ветки
+
+- main — основная ветка
+- feature/testing — ветка с тест-кейсами (слита в main)
+
+## Используемые инструменты
+
+- Windows 11 Pro 24H2
+- Mozilla Thunderbird 153 ESR
+- Git 2.56.1 (Git Bash)
